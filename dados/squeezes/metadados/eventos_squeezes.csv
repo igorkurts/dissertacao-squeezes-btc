@@ -1,0 +1,16 @@
+slug,titulo,tipo,split,evento,inicio,fim,didactic_score
+2025-07-10_bears_460m_short_liquidations,Bears perdem US$460 mi,short,TEST,2025-07-10 03:00:00,2025-07-09,2025-07-11 23:00:00,0.1863783749
+2025-07-11_record_short_wipeout,Maior wipeout de shorts de 2025,short,TEST,2025-07-11 04:00:00,2025-07-10,2025-07-12 23:00:00,0.1894410677
+2025-07-14_bearish_trader_426m_shorts,Trader bearish perde US$92 mi,short,TEST,2025-07-14 05:00:00,2025-07-13,2025-07-15 23:00:00,0.1069126109
+2025-08-25_flash_crash_550m,Flash crash de domingo,long,TEST,2025-08-25 06:00:00,2025-08-23,2025-08-26 23:00:00,0.1810136711
+2025-10-10_10_10_long_cascade,10/10: cascata historica de longs,long,TEST,2025-10-10 21:00:00,2025-10-09,2025-10-13 23:00:00,0.4208599411
+2025-10-26_trump_xi_short_squeeze,Rebote com shorts liquidados,short,TEST,2025-10-26 09:00:00,2025-10-24,2025-10-27 23:00:00,0.1015794627
+2025-11-04_longs_1b_crushed,Longs esmagados em queda de novembro,long,TEST,2025-11-04 03:00:00,2025-11-03,2025-11-05 23:00:00,0.108538066
+2025-12-11_longs_376m_post_fed,Queda pos-Fed e longs liquidados,long,TEST,2025-12-11 07:00:00,2025-12-10,2025-12-12 23:00:00,0.1245192624
+2025-12-16_ai_stock_slide_longs_584m,Queda com longs concentrados,long,TEST,2025-12-16 03:00:00,2025-12-15,2025-12-17 23:00:00,0.0442933068
+2025-12-17_shorts_scramble_exit,Shorts correm para a saida,short,TEST,2025-12-17 15:00:00,2025-12-17,2025-12-18 23:00:00,0.1371724335
+2024-03-05_ath_long_flush,ATH rejeitado e liquidacao de longs,long,TRAIN,2024-03-05 15:00:00,2024-03-04,2024-03-07 23:00:00,0.3015373482
+2024-03-20_longs_600m_reset,Rebote apos liquidacao de longs,long,TRAIN,2024-03-20 10:00:00,2024-03-19,2024-03-21 23:00:00,0.0955871335
+2024-08-05_black_monday_long_flush,Black Monday cripto,long,TRAIN,2024-08-05 06:00:00,2024-08-02,2024-08-08 23:00:00,0.3355567841
+2024-12-19_under_100k_longs_700m,BTC abaixo de 100k e longs liquidados,long,TRAIN,2024-12-19 06:00:00,2024-12-18,2024-12-21 23:00:00,0.1549125966
+2025-04-23_short_liquidations_530m,Alta do BTC e shorts liquidados,short,TRAIN,2025-04-23 06:00:00,2025-04-21,2025-04-25 23:00:00,0.177431739

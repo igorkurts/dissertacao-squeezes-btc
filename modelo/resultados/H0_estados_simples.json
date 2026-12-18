@@ -1,0 +1,23 @@
+{
+ "criterio": "12 velas com P(estado) >= 0,9; desvio de 12 velas mais próximo do desvio do estado",
+ "janelas": {
+  "Calmo": {
+   "inicio": "2024-08-25 18:00:00",
+   "fim": "2024-08-25 18:55:00",
+   "sd_pb": 7.400034041593019,
+   "n_janelas": 19217
+  },
+  "Intenso": {
+   "inicio": "2024-07-04 10:25:00",
+   "fim": "2024-07-04 11:20:00",
+   "sd_pb": 18.768929733485255,
+   "n_janelas": 3
+  },
+  "Volátil": {
+   "inicio": "2024-08-05 19:25:00",
+   "fim": "2024-08-05 20:20:00",
+   "sd_pb": 58.89875938220337,
+   "n_janelas": 6
+  }
+ }
+}

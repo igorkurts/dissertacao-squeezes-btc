@@ -1,0 +1,13 @@
+slug,titulo,tipo,split,evento
+2024-03-05_long,ATH rejeitado e liquidacao de longs,long,TRAIN,2024-03-05 16:00:00
+2024-03-05_long,ATH rejeitado e liquidacao de longs,long,TRAIN,2024-03-05 19:00:00
+2024-03-19_long,Rebote apos liquidacao de longs,long,TRAIN,2024-03-19 23:00:00
+2024-08-05_long,Black Monday cripto,long,TRAIN,2024-08-05 01:00:00
+2024-08-05_long,Black Monday cripto,long,TRAIN,2024-08-05 06:00:00
+2024-12-19_long,BTC abaixo de 100k e longs liquidados,long,TRAIN,2024-12-19 14:00:00
+2025-04-22_short,Alta do BTC e shorts liquidados,short,TRAIN,2025-04-22 21:00:00
+2025-07-10_short,Bears perdem US$460 mi,short,TEST,2025-07-10 21:00:00
+2025-08-24_long,Flash crash de domingo,long,TEST,2025-08-24 19:00:00
+2025-10-10_long,10/10: cascata historica de longs,long,TEST,2025-10-10 21:00:00
+2025-12-10_long,Queda pos-Fed e longs liquidados,long,TEST,2025-12-10 21:00:00
+2025-12-17_long,Queda com longs concentrados,long,TEST,2025-12-17 15:00:00

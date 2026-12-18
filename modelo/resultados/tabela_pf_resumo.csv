@@ -1,0 +1,14 @@
+item,valor
+teste,B — engenharia reversa do filtro de particulas de volatilidade
+n_horas_TEST_pontuadas,4409
+gatilho_liquidacao_tau (quantil TRAIN),0.00360 (q80)
+panico_frac_ativa TRAIN/TEST,0.20/0.14
+loglik_OOS M0/M1/M2/M3,18776.7 / 18762.1 / 18683.4 / 18646.6
+delta_loglik vs M0 (M1/M2/M3),-14.6 / -93.3 / -130.1
+phi (M0 aprendido),0.956 (meia-vida 15.3 h)
+GAMMA (M0),0.079
+ACF z^2 fora da banda /48 (M0/M3),1/1
+Ljung-Box z^2 lag24 p (M0/M3),0.501/0.030
+nu(z) t-MLE (M0/M3),3.19/2.95
+robustez M0 panico DEFASADO (loglik; vs M0/M1),18765.2 (-11.5 vs M0 / +3.1 vs M1)
+CONCLUSAO,"M0 vence: maior log-verossimilhanca OOS e residuo bem calibrado (Ljung-Box z^2 nao rejeita; dp(z)~1). Tirar o choque (M1), encurtar a meia-vida (M2) ou trocar por DLM gaussiano (M3) PIORA -> o passo final precisa ser um filtro de particulas com meia-vida (phi) alimentado por OID×Volume; o DLM gaussiano ingenuo subestima a vol e borra a transicao de regime."

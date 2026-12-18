@@ -1,0 +1,25 @@
+# Ambiente único do repositório (Python 3.14).
+# Com estas versões, reproducao/reproduzir.py refaz as 52 figuras e as 2 animações, e os notebooks rodam do início ao fim.
+#
+#   python3.14 -m venv .venv
+#   .venv/bin/pip install -r requirements.txt
+
+# cálculo e figuras
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.18.0
+statsmodels==0.14.6
+matplotlib==3.11.0
+pillow==12.3.0
+numba==0.65.1
+llvmlite==0.47.0
+
+# download de dados (Binance, Yahoo Finance)
+requests==2.32.5
+yfinance==1.2.0
+
+# notebooks
+nbformat==5.10.4
+nbconvert==7.16.6
+ipykernel==6.29.5
+pymupdf==2.3

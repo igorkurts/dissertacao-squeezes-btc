@@ -1,0 +1,42 @@
+Conteúdo (texto, figuras e dados) — CC BY-NC-SA 4.0
+Content (text, figures and data) — CC BY-NC-SA 4.0
+
+Copyright (c) 2026 Igor Gusev
+
+O código-fonte deste repositório (arquivos .py e .ipynb) é distribuído sob a
+licença MIT, no arquivo LICENSE.
+
+Todo o restante — os textos (.md), as figuras (.pdf, .png, .gif) e os dados de
+dados/ e das pastas resultados/ (as bases BTCUSDT, os catálogos de squeezes e
+de cascatas, a base sintética e os demais resultados) — é distribuído sob a
+licença Creative Commons Atribuição-NãoComercial-CompartilhaIgual 4.0
+Internacional (CC BY-NC-SA 4.0):
+
+    https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+Você pode copiar, redistribuir e adaptar esse material para fins não
+comerciais, desde que dê o crédito ao autor, cite a dissertação (ver
+CITATION.cff), indique se fez alterações e distribua as adaptações sob a mesma
+licença.
+
+Dados de mercado. As bases BTCUSDT, e as figuras e os resultados feitos a partir
+delas, contêm dados do Binance Vision (https://data.binance.vision), fornecidos
+sob CC BY-NC-SA 4.0 e os Binance Vision Dataset Terms. Por isso este conteúdo
+está sob CC BY-NC-SA 4.0. Este projeto não tem ligação com a Binance nem é
+patrocinado ou endossado por ela.
+
+Os arquivos da Hyperliquid em dados/externos/metais/ vêm de terceiros e seguem
+os termos de uso do fornecedor; esta licença não se aplica a eles. As séries do
+Yahoo Finance não são distribuídas aqui: os scripts as baixam na primeira
+execução.
+
+---
+
+The source code in this repository (.py and .ipynb files) is licensed under the
+MIT License (see LICENSE). Everything else — text, figures and data — is
+licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+International (CC BY-NC-SA 4.0), because the BTCUSDT datasets contain data from
+Binance Vision (https://data.binance.vision), provided under that license. This
+project is not affiliated with, sponsored or endorsed by Binance. The Hyperliquid
+files in dados/externos/metais/ remain subject to their provider's terms of use;
+Yahoo Finance series are not distributed and are downloaded by the scripts.

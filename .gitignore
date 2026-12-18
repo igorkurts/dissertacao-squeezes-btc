@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Cache do matplotlib
+.matplotlib-cache/
+.matplotlib/
+
+# Tudo o que os scripts escrevem (refeito por reproducao/reproduzir.py e pelos notebooks)
+saidas/
+
+# Séries do Yahoo Finance: não redistribuídas; os scripts as baixam na primeira execução
+dados/externos/yahoo/
+dados/externos/metais/metais_futuros_yahoo.csv
+
+# Cache bruto de download da Binance (ZIPs; refeito por dados/baixar_dados/baixar_btc_mensal.py)
+dados/brutos/
+
+# Cópias de segurança que os scripts de correção dos dados criam ao gravar
+dados/_pre_*/
+*_pre_alinhamento_*

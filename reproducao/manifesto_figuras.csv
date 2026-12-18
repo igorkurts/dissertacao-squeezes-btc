@@ -1,0 +1,55 @@
+n,figura,arquivo,capitulo,script,argumentos,funcao,ambiente,saida,estado,nota
+1,introducao/prata_trading_volume_perps.pdf,economia/figuras/prata_trading_volume_perps.pdf,1,economia/metais/gerar_grafico_metais.py,--offline,,,saidas/introducao/prata_trading_volume_perps.pdf,aprovada,
+2,economia/continuosf.pdf,economia/figuras/continuosf.pdf,2,economia/derivativos/graficos_derivativos_didaticos.py,,,,saidas/economia/continuosf.pdf,aprovada,
+3,economia/funding-rate.pdf,economia/figuras/funding-rate.pdf,2,economia/derivativos/graficos_derivativos_didaticos.py,,,,saidas/economia/funding-rate.pdf,aprovada,
+4,economia/nearest.pdf,economia/figuras/nearest.pdf,2,economia/derivativos/graficos_derivativos_didaticos.py,,,,saidas/economia/nearest.pdf,aprovada,
+5,economia/slippage.pdf,economia/figuras/slippage.pdf,2,economia/derivativos/graficos_derivativos_didaticos.py,,,,saidas/economia/slippage.pdf,aprovada,
+6,economia/squeeze.pdf,economia/figuras/squeeze.pdf,2,economia/derivativos/graficos_derivativos_didaticos.py,,,,saidas/economia/squeeze.pdf,aprovada,
+7,economia/liquidez_futuros_cme_2018.pdf,economia/figuras/liquidez_futuros_cme_2018.pdf,2,economia/derivativos/grafico_liquidez_futuros_cme_2018.py,,,,saidas/economia/liquidez_futuros_cme_2018.pdf,aprovada,
+8,squeezes/squeezes_eventos_2x2.pdf,economia/figuras/squeezes_eventos_2x2.pdf,2,economia/squeezes/squeezes_eventos_corrigidos.py,,,,saidas/eventos/squeezes_2x2_proposta.pdf,aprovada,aprovada em 05/11/2026 (rodadas 2 e 3 do painel)
+9,MLD/wold_estado_previsao.pdf,teoria/figuras/wold_estado_previsao.pdf,3,teoria/wold/wold_estado_previsao.py,,,,saidas/fundamentos/mld/wold_estado_previsao.pdf,aprovada,
+10,fama/fama_01_random_walk_tigela.pdf,teoria/figuras/fama_01_random_walk_tigela.pdf,3,teoria/fama/fama.py,,,,saidas/fundamentos/fama/fama_01_random_walk_tigela.pdf,aprovada,
+11,fama/fama_02_martingale_condicional.pdf,teoria/figuras/fama_02_martingale_condicional.pdf,3,teoria/fama/fama.py,,,,saidas/fundamentos/fama/fama_02_martingale_condicional.pdf,aprovada,
+12,fama/fama_03_fair_game_inovacao.pdf,teoria/figuras/fama_03_fair_game_inovacao.pdf,3,teoria/fama/fama.py,,,,saidas/fundamentos/fama/fama_03_fair_game_inovacao.pdf,aprovada,
+13,fama/fama_acf_hierarquia.pdf,teoria/figuras/fama_acf_hierarquia.pdf,3,teoria/fama/modular/gerar_figuras_selecionadas.py,,,,saidas/fundamentos/fama/fama_acf_hierarquia.pdf,aprovada,
+14,fama/fama_integracao_impulso.pdf,teoria/figuras/fama_integracao_impulso.pdf,3,teoria/fama/modular/gerar_figuras_selecionadas.py,,,,saidas/fundamentos/fama/fama_integracao_impulso.pdf,aprovada,
+15,memoria/adf_kpss_guia.pdf,teoria/figuras/adf_kpss_guia.pdf,3,teoria/memoria/graficos_limites_inferencia_v3.py,,fig_adf_kpss_guia,,saidas/fundamentos/modelos/adf_kpss_guia.pdf,aprovada,
+16,memoria/estacionariedade_acf.pdf,teoria/figuras/estacionariedade_acf.pdf,3,teoria/fama/modular/gerar_estacionariedade_acf.py,,,,saidas/fundamentos/memoria/fama_estacionariedade_acf.pdf,aprovada,
+17,memoria/fama_acf_pacf_memorias.pdf,teoria/figuras/fama_acf_pacf_memorias.pdf,3,teoria/fama/modular/gerar_figuras_selecionadas.py,,,,saidas/fundamentos/memoria/fama_acf_pacf_memorias.pdf,aprovada,
+18,memoria/wold_ruido_branco_acf.pdf,teoria/figuras/wold_ruido_branco_acf.pdf,3,teoria/wold/wold_ruido_branco_acf.py,,,,saidas/fundamentos/memoria/wold_ruido_branco_acf.pdf,aprovada,
+19,descritiva/decomposicao_oi.pdf,experimentos/figuras/decomposicao_oi.pdf,4,experimentos/descritiva/fig_deflacao.py,,,,saidas/deflacao/deflacao_oi.pdf,aprovada,
+20,descritiva/anatomia_squeeze.pdf,experimentos/figuras/anatomia_squeeze.pdf,4,experimentos/descritiva/fig_anatomia_squeeze.py,,,,saidas/anatomia/anatomia_squeeze.pdf,aprovada,
+21,descritiva/regra_na_pratica.pdf,experimentos/figuras/regra_na_pratica.pdf,4,experimentos/descritiva/fig_regra_na_pratica.py,,,,saidas/regra/regra_na_pratica.pdf,aprovada,
+22,descritiva/intensidade_5min_catalogo.pdf,experimentos/figuras/intensidade_5min_catalogo.pdf,4,experimentos/descritiva/fig_intensidade_catalogo.py,,,,saidas/intensidade/intensidade_5min_catalogo.pdf,aprovada,
+23,descritiva/mapa_risco.pdf,experimentos/figuras/mapa_risco.pdf,4,experimentos/descritiva/fig_mapa_risco.py,,,,saidas/ponte_regime/P1b_mapa_risco.pdf,aprovada,
+24,descritiva/granularidade.pdf,experimentos/figuras/granularidade.pdf,4,experimentos/descritiva/fig_granularidade.py,,,,saidas/escala/granularidade.pdf,aprovada,
+25,descritiva/sazonalidade_volume.pdf,experimentos/figuras/sazonalidade_volume.pdf,4,experimentos/descritiva/fig_sazonalidade.py,,,,saidas/memoria/sazonalidade_volume.pdf,aprovada,
+26,descritiva/funding_janela.pdf,experimentos/figuras/funding_janela.pdf,4,experimentos/descritiva/funding_figuras_catalogo.py,--pdf,,EVENTOS_DIR={RAIZ}/dados/entradas_funding/catalogo;SAIDA_DIR={RAIZ}/saidas/funding_catalogo,saidas/funding_catalogo/figuras/descritiva/funding_janela.pdf,aprovada,aprovada em 05/11/2026 (rodadas 2 e 3 do painel)
+27,descritiva/funding_padronizacao.pdf,experimentos/figuras/funding_padronizacao.pdf,4,experimentos/descritiva/funding_figuras.py,--pdf,,,saidas/figuras/descritiva/funding_padronizacao.pdf,aprovada,aprovada em 05/11/2026 (rodadas 2 e 3 do painel)
+28,descritiva/funding_ruido_branco.pdf,experimentos/figuras/funding_ruido_branco.pdf,4,experimentos/descritiva/funding_figuras.py,--pdf,,,saidas/figuras/descritiva/funding_ruido_branco.pdf,aprovada,aprovada em 05/11/2026 (rodadas 2 e 3 do painel)
+29,descritiva/funding_rolling_corr.pdf,experimentos/figuras/funding_rolling_corr.pdf,4,experimentos/descritiva/funding_figuras.py,--pdf,,,saidas/figuras/descritiva/funding_rolling_corr.pdf,aprovada,aprovada em 05/11/2026 (rodadas 2 e 3 do painel)
+30,sintetico/convergencia.pdf,experimentos/figuras/convergencia.pdf,4,experimentos/sintetico/figuras_finais.py,,,,saidas/figuras/sintetico/convergencia.pdf,aprovada,
+31,sintetico/regime.pdf,experimentos/figuras/regime.pdf,4,experimentos/sintetico/figuras_finais.py,,,,saidas/figuras/sintetico/regime.pdf,aprovada,
+32,sintetico/inversao.pdf,experimentos/figuras/inversao.pdf,4,experimentos/sintetico/fig_tres_fases.py,,,,saidas/figuras/sintetico/inversao.pdf,aprovada,
+33,modelo/direcao_virada_media.pdf,modelo/figuras/direcao_virada_media.pdf,4,modelo/fig_direcao_residuos_regime.py,,,,saidas/direcao/direcao_virada_media.pdf,aprovada,aprovada em 05/11/2026 (rodadas 2 e 3 do painel)
+34,modelo/estac_funding_foco.pdf,modelo/figuras/estac_funding_foco.pdf,4,modelo/direcao/estac_funding_foco.py,,,,saidas/figuras-png/descritiva/estac_funding_foco.pdf,aprovada,aprovada em 05/11/2026 (rodadas 2 e 3 do painel)
+35,modelo/qq_mapa_calor.pdf,modelo/figuras/qq_mapa_calor.pdf,4,modelo/fig_direcao_residuos_regime.py,,,,saidas/residuos/qq_mapa_calor.pdf,aprovada,"aguardava aprovação em 27/10 (LEIA_ME); a função f2 de fig_parte2.py reestima (σε, ση) por ML no treino para o resíduo z (âncora n = 17331, Q(10) = 1473,6 bate)"
+36,modelo/acf_residuo_quadrado.pdf,modelo/figuras/acf_residuo_quadrado.pdf,4,modelo/residuos/residuo_direcao_diagnosticos.py,,,,saidas/figuras-png/modelo/acf_residuo_quadrado.pdf,aprovada,
+37,modelo/H1_circulos.pdf,modelo/figuras/H1_circulos.pdf,4,modelo/fig_direcao_residuos_regime.py,,,,saidas/hmm/H1_circulos.pdf,aprovada,aguardava aprovação em 27/10 (LEIA_ME)
+38,modelo/H0_estados_velas.pdf,modelo/figuras/H0_estados_velas.pdf,4,modelo/fig_direcao_residuos_regime.py,,,,saidas/hmm/H0_estados_velas.pdf,aprovada,aguardava aprovação em 27/10 (LEIA_ME)
+39,modelo/volatil_x_cascata.pdf,modelo/figuras/volatil_x_cascata.pdf,4,modelo/regime/volatil_x_cascata.py,,,,saidas/hmm/volatil_x_cascata.pdf,aprovada,aguardava aprovação em 27/10 (LEIA_ME)
+40,modelo/H5_alarme.pdf,modelo/figuras/H5_alarme.pdf,4,modelo/regime/alarme_didatico.py,,,,saidas/hmm/H5_alarme.pdf,aprovada,aguardava aprovação em 27/10 (LEIA_ME)
+41,modelo/acf_r2.pdf,modelo/figuras/acf_r2.pdf,4,modelo/volatilidade/acf_r2.py,,,,saidas/figuras/modelo/acf_r2.pdf,aprovada,
+42,modelo/qq_pit_residuo.pdf,modelo/figuras/qq_pit_residuo.pdf,4,modelo/volatilidade/qq_pit_residuo.py,,,,saidas/figuras/modelo/qq_pit_residuo.pdf,aprovada,
+43,modelo/vbkalman_t_volatilidade.pdf,modelo/figuras/vbkalman_t_volatilidade.pdf,4,modelo/volatilidade/vbkalman_t_volatilidade.py,,,,saidas/figuras/modelo/vbkalman_t_volatilidade.pdf,aprovada,
+44,modelo/ruido_linearizacao.pdf,modelo/figuras/ruido_linearizacao.pdf,4,modelo/volatilidade/ruido_linearizacao.py,,,,saidas/figuras/modelo/ruido_linearizacao.pdf,aprovada,
+45,PF/f1.pdf,teoria/figuras/f1.pdf,5,teoria/filtro_particulas/figuras_barco.py,figuras,,,saidas/teoria/filtro_particulas/f1.pdf,aprovada,aprovada em 05/11/2026 (rodadas 2 e 3 do painel)
+46,PF/f3.pdf,teoria/figuras/f3.pdf,5,teoria/filtro_particulas/figuras_barco.py,figuras,,,saidas/teoria/filtro_particulas/f3.pdf,aprovada,aprovada em 05/11/2026 (rodadas 2 e 3 do painel)
+47,PF/f4.pdf,teoria/figuras/f4.pdf,5,teoria/filtro_particulas/figuras_barco.py,figuras,,,saidas/teoria/filtro_particulas/f4.pdf,aprovada,aprovada em 05/11/2026 (rodadas 2 e 3 do painel)
+48,PF/f8.pdf,teoria/figuras/f8.pdf,5,teoria/filtro_particulas/figuras_barco.py,figuras,,,saidas/teoria/filtro_particulas/f8.pdf,aprovada,aprovada em 05/11/2026 (rodadas 2 e 3 do painel)
+49,PF/pf_regime_R4.pdf,teoria/figuras/pf_regime_R4.pdf,5,teoria/filtro_particulas/figuras_regime.py,figura,,,saidas/teoria/filtro_particulas/pf_regime_R4.pdf,aprovada,aprovada em 05/11/2026 (rodadas 2 e 3 do painel)
+50,nuts/nuts_figura_1_custo_cegueira.pdf,teoria/figuras/nuts_figura_1_custo_cegueira.pdf,apendice,teoria/nuts/nuts.py,,,,saidas/nuts/nuts_figura_1_custo_cegueira.pdf,aprovada,
+51,nuts/nuts_figura_2_arvore_tempo.pdf,teoria/figuras/nuts_figura_2_arvore_tempo.pdf,apendice,teoria/nuts/nuts.py,,,,saidas/nuts/nuts_figura_2_arvore_tempo.pdf,aprovada,
+52,nuts/nuts_figura_3_freio_emergencia.pdf,teoria/figuras/nuts_figura_3_freio_emergencia.pdf,apendice,teoria/nuts/nuts.py,,,,saidas/nuts/nuts_figura_3_freio_emergencia.pdf,aprovada,
+53,PF/pf_barco.gif,teoria/figuras/pf_barco.gif,5,teoria/filtro_particulas/figuras_barco.py,gif,,,saidas/teoria/filtro_particulas/pf_barco.gif,aprovada,animação (não entra no PDF da tese); aprovada em 05/11/2026 (rodada 2 do painel)
+54,PF/pf_regime.gif,teoria/figuras/pf_regime.gif,5,teoria/filtro_particulas/figuras_regime.py,gif,,,saidas/teoria/filtro_particulas/pf_regime.gif,aprovada,animação (não entra no PDF da tese); aprovada em 05/11/2026 (rodada 2 do painel)
