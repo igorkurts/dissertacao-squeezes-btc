@@ -14,7 +14,7 @@
 
 [![Сигнатура сквиза](experimentos/figuras/png/anatomia_squeeze.png)](experimentos/figuras/anatomia_squeeze.pdf)
 
-**Начните отсюда:** три ноутбука в порядке диссертации: [Рынок и данные](notebooks/01_mercado_e_dados.ipynb), [Теория](notebooks/02_teoria.ipynb), [Результаты](notebooks/03_resultados.ipynb). Они объясняют каждый график, с короткими формулами и таблицами диссертации, и заново строят графики из кода. Рядом с каждым лежит копия `.html`, которая открывается в браузере вместе с анимациями.
+**Начните отсюда:** три ноутбука в порядке диссертации: [Рынок и данные](notebooks/01_mercado_e_dados.ipynb), [Теория](notebooks/02_teoria.ipynb), [Результаты](notebooks/03_resultados.ipynb). Они объясняют каждый график, с короткими формулами и таблицами диссертации, и заново строят графики из кода. Читать в браузере, с анимациями: [igorkurts.github.io/dissertacao-squeezes-btc](https://igorkurts.github.io/dissertacao-squeezes-btc/).
 
 **Воспроизведение в 3 команды** (Python 3.14):
 
@@ -46,7 +46,7 @@ python3.14 -m venv .venv
 
 ## Несколько графиков
 
-Три ноутбука ([Рынок и данные](notebooks/01_mercado_e_dados.ipynb), [Теория](notebooks/02_teoria.ipynb), [Результаты](notebooks/03_resultados.ipynb)) проходят по всем 54 графикам, к каждому строка о том, что он показывает. GitHub показывает их вместе с картинками; копии `.html` в [`notebooks/`](notebooks/) открываются в браузере.
+Три ноутбука ([Рынок и данные](notebooks/01_mercado_e_dados.ipynb), [Теория](notebooks/02_teoria.ipynb), [Результаты](notebooks/03_resultados.ipynb)) проходят по всем 54 графикам, к каждому строка о том, что он показывает. GitHub показывает их вместе с картинками, а в браузере те же страницы открываются по адресу [igorkurts.github.io/dissertacao-squeezes-btc](https://igorkurts.github.io/dissertacao-squeezes-btc/).
 
 | | |
 |---|---|

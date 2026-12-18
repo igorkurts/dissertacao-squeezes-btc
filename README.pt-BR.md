@@ -14,7 +14,7 @@ Código, dados e figuras da dissertação de mestrado em Estatística (IME-USP) 
 
 [![A assinatura do squeeze](experimentos/figuras/png/anatomia_squeeze.png)](experimentos/figuras/anatomia_squeeze.pdf)
 
-**Comece por aqui:** três notebooks, na ordem da dissertação: [Mercado e dados](notebooks/01_mercado_e_dados.ipynb), [Teoria](notebooks/02_teoria.ipynb), [Resultados](notebooks/03_resultados.ipynb). Eles explicam cada figura, com fórmulas curtas e as tabelas da tese, e refazem as figuras a partir do código. Cada um tem uma cópia `.html` ao lado, que abre no navegador com as animações.
+**Comece por aqui:** três notebooks, na ordem da dissertação: [Mercado e dados](notebooks/01_mercado_e_dados.ipynb), [Teoria](notebooks/02_teoria.ipynb), [Resultados](notebooks/03_resultados.ipynb). Eles explicam cada figura, com fórmulas curtas e as tabelas da tese, e refazem as figuras a partir do código. Para ler no navegador, com as animações: [igorkurts.github.io/dissertacao-squeezes-btc](https://igorkurts.github.io/dissertacao-squeezes-btc/).
 
 **Reproduzir em 3 comandos** (Python 3.14):
 
@@ -46,7 +46,7 @@ Um *squeeze* é uma cascata de liquidações. O preço anda num sentido, as posi
 
 ## Algumas figuras
 
-Os três notebooks ([Mercado e dados](notebooks/01_mercado_e_dados.ipynb), [Teoria](notebooks/02_teoria.ipynb), [Resultados](notebooks/03_resultados.ipynb)) passam pelas 54 figuras, cada uma com uma linha sobre o que mostra. O GitHub os exibe com as imagens; as cópias `.html` em [`notebooks/`](notebooks/) são as mesmas páginas, para baixar e abrir no navegador.
+Os três notebooks ([Mercado e dados](notebooks/01_mercado_e_dados.ipynb), [Teoria](notebooks/02_teoria.ipynb), [Resultados](notebooks/03_resultados.ipynb)) passam pelas 54 figuras, cada uma com uma linha sobre o que mostra. O GitHub os exibe com as imagens, e as mesmas páginas abrem no navegador em [igorkurts.github.io/dissertacao-squeezes-btc](https://igorkurts.github.io/dissertacao-squeezes-btc/).
 
 | | |
 |---|---|
